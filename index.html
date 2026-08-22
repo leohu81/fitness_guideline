@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>健身肌肉解剖圖解</title>
+<style>
+/* 全域樣式：黑色背景與深色風格 */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #000000;
+  color: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  padding: 40px 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+header h1 {
+  font-size: 2.2rem;
+  color: #ffffff;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+}
+
+header p {
+  color: #888888;
+  font-size: 1rem;
+}
+
+/* 網格布局：預設 3 欄 (每行 3 張圖片) */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* 卡片與連結樣式 */
+.card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.card {
+  background-color: #121212;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #222222;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+}
+
+.card-link .card {
+  cursor: pointer;
+}
+
+.card-link:hover .card {
+  transform: translateY(-6px);
+  border-color: #ff3b30;
+  box-shadow: 0 10px 20px rgba(255, 59, 48, 0.25);
+}
+
+.image-wrapper {
+  width: 100%;
+  padding-top: 100%; /* 保持 1:1 正方形比例 */
+  position: relative;
+  background-color: #050505;
+}
+
+.image-wrapper img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* 完整顯示圖片內容 */
+  padding: 10px;
+}
+
+.card-title {
+  padding: 15px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #e0e0e0;
+  text-align: center;
+  width: 100%;
+  background-color: #181818;
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-link:hover .card-title {
+  color: #ff3b30;
+}
+
+/* 響應式設計：平板顯示 2 欄，手機顯示 1 欄 */
+@media (max-width: 900px) {
+  .grid-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .grid-container {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>肌肉解剖與訓練部位圖解</h1>
+  <p>Fitness Muscle Anatomy Guide</p>
+</header>
+
+<div class="grid-container">
+  <!-- 第 1 列 -->
+  <!-- 胸肌 (有連結 -> chest.html) -->
+  <a href="chest.html" class="card-link">
+    <div class="card">
+      <div class="image-wrapper">
+        <img src="胸肌.jpg" alt="胸肌">
+      </div>
+      <div class="card-title">胸肌 ➔</div>
+    </div>
+  </a>
+
+  <!-- 背闊肌 (有連結 -> back.html) -->
+  <a href="back.html" class="card-link">
+    <div class="card">
+      <div class="image-wrapper">
+        <img src="背括肌.jpg" alt="背闊肌">
+      </div>
+      <div class="card-title">背闊肌 ➔</div>
+    </div>
+  </a>
+
+  <!-- 肩膀 (有連結 -> shoulders.html) -->
+  <a href="shoulders.html" class="card-link">
+    <div class="card">
+      <div class="image-wrapper">
+        <img src="肩膀.jpg" alt="肩膀">
+      </div>
+      <div class="card-title">肩膀（三角肌） ➔</div>
+    </div>
+  </a>
+
+  <!-- 第 2 列 -->
+  <div class="card">
+    <div class="image-wrapper">
+      <img src="二頭肌.jpg" alt="二頭肌">
+    </div>
+    <div class="card-title">二頭肌</div>
+  </div>
+
+  <div class="card">
+    <div class="image-wrapper">
+      <img src="三頭肌.jpg" alt="三頭肌">
+    </div>
+    <div class="card-title">三頭肌</div>
+  </div>
+
+  <div class="card">
+    <div class="image-wrapper">
+      <img src="肚子.jpg" alt="腹肌">
+    </div>
+    <div class="card-title">腹肌（核心）</div>
+  </div>
+
+  <!-- 第 3 列 -->
+  <div class="card">
+    <div class="image-wrapper">
+      <img src="前大腿.jpg" alt="前大腿">
+    </div>
+    <div class="card-title">前大腿（股四頭肌）</div>
+  </div>
+
+  <div class="card">
+    <div class="image-wrapper">
+      <img src="後大腿.jpg" alt="後大腿">
+    </div>
+    <div class="card-title">後大腿（腿後肌群）</div>
+  </div>
+
+  <div class="card">
+    <div class="image-wrapper">
+      <img src="屁股.jpg" alt="臀肌">
+    </div>
+    <div class="card-title">臀肌</div>
+  </div>
+
+  <!-- 第 4 列 -->
+  <!-- 斜方肌 (有連結 -> trapezius.html) -->
+  <a href="trapezius.html" class="card-link">
+    <div class="card">
+      <div class="image-wrapper">
+        <img src="協防肌.jpg" alt="斜方肌">
+      </div>
+      <div class="card-title">斜方肌 ➔</div>
+    </div>
+  </a>
+</div>
+
+</body>
+</html>
